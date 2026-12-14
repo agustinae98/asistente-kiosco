@@ -1,0 +1,7 @@
+# Clave de la API: NUNCA se sube a GitHub
+.env
+# Base de datos de ejemplo (se crea con python generar_datos.py)
+datos/*.db
+# Python
+__pycache__/
+.venv/

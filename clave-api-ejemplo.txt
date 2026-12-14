@@ -1,0 +1,11 @@
+# Copiá este archivo como ".env" (con el punto adelante y sin extensión) y completá tu clave.
+
+# Opción GRATIS (por defecto): Groq. Clave en https://console.groq.com/keys (no pide tarjeta)
+GROQ_API_KEY=pegá-acá-tu-clave-de-groq
+
+# Opción paga: la API de Claude (https://console.anthropic.com). Descomentá estas dos líneas para usarla:
+# KIOSCO_PROVEEDOR=claude
+# ANTHROPIC_API_KEY=pegá-acá-tu-clave-de-claude
+
+# Opcional: otro modelo del proveedor elegido
+# KIOSCO_MODELO=llama-3.3-70b-versatile
