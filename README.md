@@ -9,7 +9,7 @@ consulta la base de datos del kiosco (SQLite) y arma la respuesta con números r
 **Funciona gratis** con [Groq](https://console.groq.com) (modelos abiertos, sin tarjeta) y también con la
 **API de Claude**: el mismo agente, dos proveedores.
 
-**👉 Probalo online:** _(link de Streamlit, cuando esté publicado)_
+**👉 [Probalo online](https://asistente-kiosco-oshdqfbfqrrhsxtpyaguyu.streamlit.app/)** (la app puede tardar unos segundos en despertarse)
 
 Es el tercer proyecto de una serie:
 1. [Control de stock · Kiosco](https://github.com/agustinae98/stock-kiosco): la app que registra las ventas.
